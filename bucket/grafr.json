@@ -1,12 +1,12 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Local-first W3C semantic codebase graph, architectural control plane, and verification oracle",
     "homepage": "https://giripriyadarshan.github.io/grafr/",
-    "license": "MIT|Apache-2.0",
+    "license": "LicenseRef-MITNC-1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.1/grafr-cli-x86_64-pc-windows-msvc.zip",
-            "hash": "d7d9034635ab9d3feff6da262c578158db48164a6ca90f56885ea4125f70944c"
+            "url": "https://github.com/giripriyadarshan/grafr/releases/download/v0.1.2/grafr-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "f9ef983bcddb876c7a7d17756889028211146e92a81680d62d450ec30f26c5f5"
         }
     },
     "bin": "grafr.exe",
